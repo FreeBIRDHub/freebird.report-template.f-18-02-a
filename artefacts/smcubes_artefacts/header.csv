@@ -1,0 +1,43 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_18.02.a_X0010,F_18.02.a,X,0010,Gross carrying amount,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0020,F_18.02.a,X,0020,of which: Exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0030,F_18.02.a,X,0030,Performing,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0040,F_18.02.a,X,0040,Not past due or Past due <= 30 days,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0050,F_18.02.a,X,0050,Past due > 30 days <= 90 days,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0060,F_18.02.a,X,0060,of which: Exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0070,F_18.02.a,X,0070,of which: Performing forborne exposures under probation reclassified from non-performing,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0080,F_18.02.a,X,0080,Non Performing,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0090,F_18.02.a,X,0090,Unlikely to pay that are not past due or past due <= 90 days,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0100,F_18.02.a,X,0100,Past due > 90 days <= 180 days,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0110,F_18.02.a,X,0110,Past due > 180 days <= 1 year,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0120,F_18.02.a,X,0120,Past due > 1 years <= 2 years,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0130,F_18.02.a,X,0130,Past due > 2 years <= 5 years,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0140,F_18.02.a,X,0140,Past due > 5 years <= 7 years,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0150,F_18.02.a,X,0150,Past due > 7 years,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0160,F_18.02.a,X,0160,Of which: defaulted,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0170,F_18.02.a,X,0170,Of which: Non-performing exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0180,F_18.02.a,X,0180,"Accumulated impairment, accumulated negative changes in fair value due to credit risk",2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0190,F_18.02.a,X,0190,of which: Exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0200,F_18.02.a,X,0200,Performing exposures - Accumulated impairment,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0210,F_18.02.a,X,0210,Of which: Performing exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0220,F_18.02.a,X,0220,"Non-performing exposures - Accumulated impairment, accumulated  negative changes in fair value due to credit risk",2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0230,F_18.02.a,X,0230,Unlikely to pay that are not past due or past due <= 90 days,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0240,F_18.02.a,X,0240,Past due > 90 days <= 180 days,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0250,F_18.02.a,X,0250,Past due > 180 days <= 1 year,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0260,F_18.02.a,X,0260,Past due > 1 years <= 2 years,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0270,F_18.02.a,X,0270,Past due > 2 years <= 5 years,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0280,F_18.02.a,X,0280,Past due > 5 years <= 7 years,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0290,F_18.02.a,X,0290,Past due > 7 years,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_X0300,F_18.02.a,X,0300,Of which: Non-performing exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_Y0009,F_18.02.a,Y,0009,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_Y0010,F_18.02.a,Y,0010,Commercial real estate (CRE) loans to small and medium-sized enterprises,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_Y0020,F_18.02.a,Y,0020,Commercial real estate (CRE) loans to non-financial corporations other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_Y0030,F_18.02.a,Y,0030,Loans collateralised by commercial immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_Y0040,F_18.02.a,Y,0040,Of which: Loans with LTV ratio higher than 60% and less than or equal to 80%,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_Y0050,F_18.02.a,Y,0050,Of which: Loans with LTV ratio higher than 80% and less than or equal to 100%,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_Y0060,F_18.02.a,Y,0060,Of which: Loans with LTV ratio higher than 100%,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_Y0069,F_18.02.a,Y,0069,Households,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_Y0070,F_18.02.a,Y,0070,Loans collateralised by residential immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_Y0080,F_18.02.a,Y,0080,Of which: Loans with LTV ratio higher than 60% and less than or equal to 80%,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_Y0090,F_18.02.a,Y,0090,Of which: Loans with LTV ratio higher than 80% and less than or equal to 100%,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.a_Y0100,F_18.02.a,Y,0100,Of which: Loans with LTV ratio higher than 100%,2026-03-01,9999-12-31
